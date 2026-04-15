@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋, I'm Udit Katre
 
-<!--
-**Uditkatre252/Uditkatre252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Full Stack Developer | Java | MERN Stack  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 About Me
+- 🎓 BTech CSE Student  
+- 💻 Learning Java Full Stack Development  
+- 🎯 Goal: Crack job + earn money  
+- 📚 Currently focusing on DSA + Projects  
+
+---
+
+## 🛠️ Skills
+- 💡 Languages: Java, JavaScript  
+- 🌐 Frontend: HTML, CSS, React  
+- 🔧 Backend: Node.js, Express  
+- 🗄️ Database: MongoDB, MySQL  
+
+---
+
+## 📌 Projects
+- 🔹 Hospital Management System (MERN)
+- 🔹 DSP – Study Platform  
+- 🔹 API Projects in JavaScript  
+
+---
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=Uditkatre252&show_icons=true)
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: (add link)
+- Email: (your email)
+
+---
+
+💪 “Building my future with code”
+
+
